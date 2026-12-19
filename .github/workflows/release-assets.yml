@@ -8,11 +8,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Upload PDFs to v1.0 release
+      - name: Upload book files to v1.0 release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release upload v1.0 \
             Complete-Cybersecurity-Career-Master-Book-FREE-889-pages.pdf \
             Complete-Cybersecurity-Career-Master-Book-FREE-SAMPLE-30-pages.pdf \
+            Complete-Cybersecurity-Career-Master-Book-FREE.epub \
             --clobber --repo ${{ github.repository }}

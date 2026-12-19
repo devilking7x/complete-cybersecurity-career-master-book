@@ -10,6 +10,7 @@ By **MOHD Raja** ([@devilking7x](https://github.com/devilking7x))
 ## 📥 Free Download
 
 - **Full book (889 pages, FREE):** [Complete-Cybersecurity-Career-Master-Book-FREE-889-pages.pdf](https://github.com/devilking7x/complete-cybersecurity-career-master-book/releases/download/v1.0/Complete-Cybersecurity-Career-Master-Book-FREE-889-pages.pdf)
+- **EPUB (phone/e-reader ke liye, FREE):** [Complete-Cybersecurity-Career-Master-Book-FREE.epub](https://github.com/devilking7x/complete-cybersecurity-career-master-book/releases/download/v1.0/Complete-Cybersecurity-Career-Master-Book-FREE.epub)
 - **Free sample (30 pages):** [Complete-Cybersecurity-Career-Master-Book-FREE-SAMPLE-30-pages.pdf](https://github.com/devilking7x/complete-cybersecurity-career-master-book/releases/download/v1.0/Complete-Cybersecurity-Career-Master-Book-FREE-SAMPLE-30-pages.pdf)
 - Ya [Releases page](https://github.com/devilking7x/complete-cybersecurity-career-master-book/releases/latest) se latest version lo.
 
