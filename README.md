@@ -39,6 +39,15 @@ indicative hain, official source se verify karo.
 © 2026 MOHD Raja. Book **free** hai — bina badle aage bhej sakte ho,
 **bechna mana hai**.
 
+## Free Microsoft Learn resources
+
+Main ek **Microsoft Student Ambassador** hu — book ke saath ye free Microsoft Learn resources bhi kaam aayenge:
+
+- **Security Fundamentals (SC-900 path):** https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity?wt.mc_id=studentamb_694826
+- **Azure Fundamentals (AZ-900 path):** https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/?wt.mc_id=studentamb_694826
+- **GitHub Skills on Microsoft Learn:** https://learn.microsoft.com/en-us/training/github?wt.mc_id=studentamb_694826
+- **Student certifications hub:** https://learn.microsoft.com/en-us/training/student-hub/certifications?wt.mc_id=studentamb_694826
+
 ## Roz ke tips
 - WhatsApp Channel **Raza7x.Security**: https://whatsapp.com/channel/0029Vb9fpn0ISTkNwB3ER01P
 - Telegram: https://t.me/raza7xs
